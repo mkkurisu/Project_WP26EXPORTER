@@ -1,0 +1,12 @@
+NekoParse, dışa aktarılan WhatsApp sohbetlerini (.zip arşivleri veya .txt + medya klasörleri) tamamen çevrimdışı olarak hızlı, aranabilir ve yerel bir sohbet deneyimine dönüştürür.
+
+Özellikler:
+- Dev sohbetler için akış tabanlı ayrıştırıcı ve SQLite FTS5 dizini
+- Satır içi fotoğraf, GIF, hareketli çıkartma, video, sesli mesaj ve belgeler
+- Tam metin arama, tarihe atlama, yıldızlı mesajlar ve kaldığın yerden devam
+- Yakınlaştırılabilir tam ekran görüntüleyicili kategorili medya galerisi
+- Kendi mesajlarını sağa hizalamak için "Ben kimim?" seçici
+- Birden çok tema ve düşük donanım performans modu
+- Türkçe, İngilizce ve Almanca arayüz
+
+Gizlilik: ağ erişimi gerekmez; telemetri, analitik veya kapalı kaynak SDK yoktur. Sohbetlerin cihazından asla çıkmaz.

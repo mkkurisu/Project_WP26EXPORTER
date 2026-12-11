@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "NekoParse",
+  "outputfilename": "nekoparse",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm build",
+  "frontend:dev:watcher": "pnpm dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "mkkurisu"
+  },
+  "info": {
+    "companyName": "mkkurisu",
+    "productName": "NekoParse",
+    "productVersion": "0.1.0",
+    "copyright": "GPL-3.0-or-later",
+    "comments": "Offline WhatsApp chat archive viewer"
+  }
+}

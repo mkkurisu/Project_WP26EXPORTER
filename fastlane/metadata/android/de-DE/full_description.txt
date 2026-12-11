@@ -1,0 +1,12 @@
+NekoParse verwandelt exportierte WhatsApp-Chats (.zip-Archive oder .txt + Medienordner) in ein schnelles, durchsuchbares, natives Chat-Erlebnis - vollständig offline.
+
+Funktionen:
+- Streaming-Parser und SQLite-FTS5-Index für riesige Chats
+- Fotos, GIFs, animierte Sticker, Videos, Sprachnachrichten und Dokumente direkt im Verlauf
+- Volltextsuche, Datumssprung, markierte Nachrichten und Fortsetzen an der letzten Position
+- Kategorisierte Mediengalerie mit zoombarer Vollbildansicht
+- "Wer bin ich?"-Auswahl, um eigene Nachrichten rechts anzuzeigen
+- Mehrere Designs und ein Leistungsmodus für schwache Geräte
+- Oberfläche auf Türkisch, Englisch und Deutsch
+
+Datenschutz: kein Netzwerkzugriff nötig, keine Telemetrie, keine Analyse, keine proprietären SDKs. Deine Chats verlassen nie dein Gerät.

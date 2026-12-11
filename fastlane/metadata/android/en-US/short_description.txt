@@ -1,0 +1,1 @@
+Offline WhatsApp chat archive viewer with fast search and inline media.

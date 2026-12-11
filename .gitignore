@@ -1,0 +1,26 @@
+# Raw reference graphics (never commit)
+ref_app_icon.png
+ref_app_icon2.png
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+
+# Dependencies & build outputs
+node_modules/
+dist/
+desktop/build/bin/
+dist-linux/
+dist-windows/
+desktop/frontend/package.json.md5
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.iml
